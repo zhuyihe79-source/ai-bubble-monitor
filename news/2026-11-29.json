@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T07:37:48+08:00",
+  "window": "2026-11-28 至 2026-11-29",
+  "assessment": {
+    "level": 4,
+    "reason": "维持规则值4级（七日净方向+0.354，权重56.5）：周末新增7条都是2分的后续或背景信息，Anthropic重回发行价之上、谷歌有意加租SpaceX算力、韩国吉瓦级数据中心开工这三条风险下降，与AI债务发行创纪录、GPU证券化债向亚洲分销、存储ETF连续四个月流出这三条风险上升大致抵消；英伟达主题周末没有新的一手消息。数据面上价格层仍触发（NVDA回撤-37.1%）、需求层正常，下周黄仁勋国会作证前没有调整评级的理由。"
+  },
+  "items": [
+    {
+      "published": "2026-11-28",
+      "title": "Anthropic Shares Rise Above IPO Price After Volatile First Week on Nasdaq",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-27/anthropic-shares-jump-after-volatile-first-week-since-record-ipo",
+      "topic": "financing",
+      "importance": 2,
+      "direction": "risk_down",
+      "summary": "Anthropic周五涨近11%，收于91.88美元，是11月19日上市以来最高收盘，结束了连续两天收在83美元发行价下方的局面。",
+      "implication": "史上最大IPO重新站上发行价，AI公司的股权融资窗口暂时稳住；但这是感恩节后半日交易里随大盘反弹，12月15日首次解禁时才是真正的承接测试。"
+    },
+    {
+      "published": "2026-11-28",
+      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+      "source": "CNBC（路透）",
+      "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
+      "topic": "demand",
+      "importance": 2,
+      "direction": "risk_down",
+      "summary": "马斯克周六在X上称谷歌有意向SpaceX租用更多算力，未给金额；现有合同是谷歌从今年10月起每月付9.2亿美元，直到2029年6月。",
+      "implication": "马斯克同时称大型训练集群租价在涨、5000卡以下的小单在降价，平均单卡租价仍在上升；这和前一天SemiAnalysis说Blackwell短租降价可以同时成立：需求集中在大客户的大集群，小型新云的定价压力更大。只是口头表态，分量有限。"
+    },
+    {
+      "published": "2026-11-28",
+      "title": "Lee vows all-out efforts to lead AI race at data center groundbreaking in Gangwon",
+      "source": "The Korea Times（韩联社）",
+      "url": "https://www.koreatimes.co.kr/southkorea/20261128/lee-vows-all-out-efforts-to-lead-ai-race-at-data-center-groundbreaking-in-gangwon",
+      "topic": "demand",
+      "importance": 2,
+      "direction": "risk_down",
+      "summary": "GS集团在韩国东海市为首期1.2吉瓦AI数据中心动工，两期共2.4吉瓦，2029年投运；公司称含GPU和存储总投资最高120万亿韩元。",
+      "implication": "抛售期间仍有吉瓦级项目开工，亚洲的AI基建投入没有停；但项目由政府力推、2029年才投运，报道没有提到租户，算不上已验证的付费需求。"
+    },
+    {
+      "published": "2026-11-29",
+      "title": "Nuclear energy referendum passes with 7 million ‘yes’ votes",
+      "source": "Taipei Times",
+      "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573",
+      "topic": "demand",
+      "importance": 2,
+      "direction": "neutral",
+      "summary": "台湾公投以743万票赞成、456万票反对通过“以核电发展经济、废除非核家园政策”，赞成率61.99%，投票率62.79%创新高。",
+      "implication": "台湾芯片和AI用电的长期供电约束有望放松，对台积电扩产是加分；但核电恢复需要多年，对未来6–12个月的需求判断没有直接影响。"
+    },
+    {
+      "published": "2026-11-29",
+      "title": "KB Securities arranges $300 million in SpaceX GPU financing bonds",
+      "source": "Chosunbiz",
+      "url": "https://biz.chosun.com/en/en-finance/2026/11/29/J43WAZNZEZHMHAIUYUCQKPK6HQ/",
+      "topic": "financing",
+      "importance": 2,
+      "direction": "risk_up",
+      "summary": "KB证券向韩国机构分销SpaceX约440亿美元GPU融资中的3亿美元优先级担保债，评级A3、年收益率8.259%，卖不掉的部分要自己认购。",
+      "implication": "这批债由Apollo的特殊目的实体发行、靠GPU租金偿付，正在分销给亚洲机构投资者，AI硬件的信用风险在向更远的持有人扩散；金额小，但说明发行方在主动扩大买家范围。"
+    },
+    {
+      "published": "2026-11-28",
+      "title": "Global AI-related debt issuance hits a record $599 billion in 2026",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/global-ai-debt-issuance-record-599-billion/",
+      "topic": "financing",
+      "importance": 2,
+      "direction": "risk_up",
+      "summary": "据Crypto Briefing转述的市场统计，今年全球AI相关债务发行已达创纪录的5990亿美元，是2025年全年纪录的两倍多，以投资级债为主。",
+      "implication": "未找到一手统计来源，按规则降为2分；文中引用的摩根大通资管（11月中约6000亿）和美联储（截至10月超6800亿）口径不同但方向一致，与看板上云厂商有息负债同比+127.8%的触发信号相互印证。"
+    },
+    {
+      "published": "2026-11-29",
+      "title": "DRAM ETF Heads for a Fourth Straight Month of Outflows as Memory Risks Linger",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/news/26/11/63689402/dram-etf-heads-for-a-fourth-straight-month-of-outflows-as-memory-risks-linger",
+      "topic": "memory",
+      "importance": 2,
+      "direction": "risk_up",
+      "summary": "据ETF Database数据，Roundhill存储ETF（DRAM）11月赎回超过23亿美元，连续第四个月净流出；三星、SK海力士较高点跌逾50%。",
+      "implication": "美光等存储股预期市盈率已不到5倍，资金仍在撤出，说明市场在提前交易存储涨价周期见顶，与TrendForce把DRAM合约价转跌时点定在2028年的判断同向；这是价格层的证据，不是需求转弱的证据。"
+    }
+  ]
+}
