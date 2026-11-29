@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T08:10:00+08:00",
+  "window": "2026-11-29 至 2026-11-30",
+  "assessment": {
+    "level": 4,
+    "reason": "维持规则值4级（七日净方向+0.438，权重48）：周末新增5条，风险上升的两条（哈塞特称证实流入中国就收紧管制、英伟达要求新云先交客户名单）都是黄仁勋事件和出口管制的延续，另三条中性；需求主题周末没有新的一手消息，本次未找到有分量的反面证据。数据面价格层仍触发（NVDA回撤-37.1%）、需求层正常，本周国会问询和美联储加息都偏向风险，但没有新的需求证据，不调整。"
+  },
+  "items": [
+    {
+      "published": "2026-11-30",
+      "title": "US to tighten controls if chips reached China, Trump’s economic adviser Hassett says",
+      "source": "The Straits Times（彭博）",
+      "url": "https://www.straitstimes.com/world/united-states/us-to-tighten-controls-if-chips-reached-china-trumps-economic-adviser-hassett-says",
+      "topic": "nvidia",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "白宫经济顾问哈塞特周日称，若证实最先进芯片流入中国，出口管制将收紧，下一代芯片的销售程序也会更严；特朗普同日表示中国不应获得Blackwell。",
+      "implication": "黄仁勋本周国会问询前，政府首次把Blackwell现身上海的报道和收紧管制挂上钩，英伟达对东南亚、中东等转口风险地区的出货审查只会更严；但哈塞特同时淡化影响、称流出的芯片很快过时，目前是表态而不是新规。"
+    },
+    {
+      "published": "2026-11-30",
+      "title": "Nvidia reportedly makes neoclouds disclose customer demand before GPU allocations",
+      "source": "Crypto Briefing（援引The Information）",
+      "url": "https://cryptobriefing.com/nvidia-neoclouds-disclose-customer-demand-gpus/",
+      "topic": "nvidia",
+      "importance": 2,
+      "direction": "risk_up",
+      "summary": "据The Information报道，英伟达现要求新云厂商在分配芯片前提交终端客户名单和每个客户的算力需求，数据中心工期延误时还可收回已分配的硬件。",
+      "implication": "英伟达把出口合规和交付风险一起压给新云：没有落地客户、工期不稳的项目更难拿到卡，新云扩张和融资会放慢；这也说明英伟达不再无条件给新云输送需求，循环交易的力度在减弱。原文付费，未能直接核对，按规则降为2分。"
+    },
+    {
+      "published": "2026-11-30",
+      "title": "Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
+      "topic": "nvidia",
+      "importance": 2,
+      "direction": "neutral",
+      "summary": "彭博称亚马逊正把自研Trainium芯片做成对外销售的数十亿美元业务，首批计划2027年底交付客户数据中心；贝索斯称它可能成为公司第四大支柱。",
+      "implication": "云厂商自研芯片从自用走向外卖，2027年后英伟达的定价权和毛利率会受压；但Trainium仍受台积电产能和软件生态限制，短期改变不了英伟达供不应求的局面。本周AWS re:Invent会给出更多细节。"
+    },
+    {
+      "published": "2026-11-29",
+      "title": "Five Major Financial Groups Eye 2 Trillion Won Stabilization Fund",
+      "source": "Chosun Ilbo",
+      "url": "https://www.chosun.com/english/market-money-en/2026/11/29/67VIJROTO5ALNKISSZESTLDZSM/",
+      "topic": "financing",
+      "importance": 2,
+      "direction": "neutral",
+      "summary": "韩国五大金融集团考虑把证券市场稳定基金认缴额各提高到最多2万亿韩元，基金规模可能从10.76万亿扩大到约20万亿；金融委11月30日开紧急会议。",
+      "implication": "继上周亚洲三地放宽杠杆护盘后，韩国准备动用并扩大救市基金，说明存储股暴跌已经成了金融稳定问题；救市能托住指数，但不改变三星、海力士的盈利前景，银行也担心挤占贷款和分红能力。"
+    },
+    {
+      "published": "2026-11-30",
+      "title": "KOSPI Halves From Peak After 116% Surge, Bloomberg Says",
+      "source": "Seoul Economic Daily（援引彭博）",
+      "url": "https://en.sedaily.com/market/2026/11/30/kospi-halves-from-peak-after-116-percent-surge-bloomberg",
+      "topic": "memory",
+      "importance": 2,
+      "direction": "neutral",
+      "summary": "彭博称KOSPI年内涨幅由6月的116%缩至17%，外资创纪录流出1540亿美元，海力士较高点跌约62%；同期成分股远期盈利预期上调近32%。",
+      "implication": "股价和盈利预期反向走，是“价格已破、需求未破”在存储上的样子：要么分析师预测还没下调（法巴持此看法），要么股价跌过了头；12月17日美光财报是第一个检验点。"
+    }
+  ]
+}
