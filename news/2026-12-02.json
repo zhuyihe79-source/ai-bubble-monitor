@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T07:50:00+08:00",
+  "window": "2026-12-01 至 2026-12-02",
+  "assessment": {
+    "level": 4,
+    "reason": "维持规则值4级（七日净方向+0.320，权重48.5）：克雷斯重申增长指引让NVDA回撤收窄到34.5%、看板阶段回到扩张（重要性5、风险下降），Marvell上调指引、TrendForce称云厂商追单、Hut 8签72亿美元租约都是需求端硬证据；但融资端同一天连出四条压力——OpenAI 200亿美元融资难产、亚马逊首次发130亿可转债、法兴收紧数据中心贷款、穆迪称capex超过现金流，阶段离触发线只差约0.5个百分点，不宜降到3级。融资主题本次未找到有分量的反面证据。"
+  },
+  "items": [
+    {
+      "published": "2026-12-02",
+      "title": "Nvidia CFO says export curbs, leadership turmoil have not dented growth plans",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/",
+      "topic": "nvidia",
+      "importance": 5,
+      "direction": "risk_down",
+      "signal": "nvda_drawdown",
+      "summary": "英伟达CFO在UBS大会重申下财年收入增长75%，称需求仍超供给、未见云厂商支出在2028年前见顶，10-Q接近完成。NVDA收156.67美元、涨2.7%。",
+      "implication": "NVDA距52周高点回撤收窄到34.5%，退出35%触发线，看板阶段由价格回调回到扩张；但只高出触发线约0.5个百分点，跌回155.5美元下方就会再变，SEC调查和12月4日10-Q截止仍未了结。"
+    },
+    {
+      "published": "2026-12-02",
+      "title": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense",
+      "source": "Reuters",
+      "url": "https://live.euronext.com/en/financial-news/nvidias-huang-denies-sharing-secrets-suspected-china-spy-trump-comes-his-defense",
+      "topic": "nvidia",
+      "importance": 3,
+      "direction": "neutral",
+      "summary": "黄仁勋在众议院闭门问询前发书面声明，称不认为Alice Huang是间谍、未提供敏感信息，公司遵守出口管制；特朗普称“很真实”，杰弗里斯称他不够坦诚。",
+      "implication": "第一场问询没有出现新的打击，白宫继续力挺，治理风险暂未升级；但民主党不满意，12月3日参院银行委员会听证和SEC、司法部调查仍可能带来更严的管制或处罚。"
+    },
+    {
+      "published": "2026-12-01",
+      "title": "Exclusive-Megaspeed Records Reveal $13 Billion in Nvidia Deals With Alibaba Unit, Inspur-Linked Supplier",
+      "source": "Reuters（U.S. News转载）",
+      "url": "https://www.usnews.com/news/top-news/articles/2026-12-01/exclusive-megaspeed-records-reveal-13-billion-in-nvidia-deals-with-alibaba-unit-inspur-linked-supplier",
+      "topic": "nvidia",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "路透看到的内部记录显示，Megaspeed在2024–25年签下133亿美元受对华管制的英伟达硬件合同，客户含阿里巴巴子公司；记录未显示硬件运进中国。",
+      "implication": "规模说明中国企业经海外机房获取先进算力曾是英伟达不小的需求来源，这部分在远程访问新规下会收缩；同日纽约时报称约400台英伟达服务器出现在与Alice Huang相关的中国公司，管制收紧的压力在累积。"
+    },
+    {
+      "published": "2026-12-01",
+      "title": "Global DRAM Industry Revenue Rises 24.5% QoQ in 3Q26, Driven by Additional Orders from North American CSPs, Says TrendForce",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "据TrendForce，三季度DRAM营收环比增24.5%至1926亿美元，北美云厂商追单；四季度通用DRAM合约价预计涨10–15%，含HBM涨15–20%。",
+      "implication": "云厂商追单是需求仍在的硬证据，和前一天DDR4、NAND涨幅放缓的数据并不矛盾：涨价集中在服务器和HBM；但近半采购量受长约价格上限约束，手机和PC已接近承受极限。"
+    },
+    {
+      "published": "2026-12-02",
+      "title": "Marvell lifts full-year revenue outlook, shares slip on Lumentum deal worries",
+      "source": "Reuters（MarketScreener转载）",
+      "url": "https://www.marketscreener.com/news/marvell-forecasts-quarterly-revenue-largely-above-estimates-ce7851dfd08df721",
+      "topic": "nvidia",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "Marvell把2028财年收入指引从200亿美元上调到220亿以上，高于预期197亿；四季度指引39亿美元，称定制芯片业务明年将翻倍以上。盘后股价跌6%。",
+      "implication": "云厂商自研芯片订单在加速，说明AI资本开支没有收缩，只是更多流向英伟达以外；股价下跌来自1150亿美元收购Lumentum的稀释担忧，不是需求问题。"
+    },
+    {
+      "published": "2026-12-01",
+      "title": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports",
+      "source": "Reuters（援引FT）",
+      "url": "https://www.reuters.com/legal/transactional/openai-struggles-close-20-billion-fundraise-investor-doubts-grow-ft-reports-2026-12-01/",
+      "topic": "financing",
+      "importance": 4,
+      "direction": "risk_up",
+      "summary": "据FT，OpenAI按1.25万亿美元估值募资200亿美元迟迟无法完成，已延长截止期；投资人担心估值和烧钱，上季含股权激励亏损约135亿美元。路透未能独立核实。",
+      "implication": "Anthropic上市后，最大的AI实验室在私募市场拿钱变难，这直接关系到甲骨文、CoreWeave等以OpenAI合同做抵押的融资链；OpenAI称三季度收入年化增速超70%，问题在资金缺口而不是需求。"
+    },
+    {
+      "published": "2026-12-01",
+      "title": "Amazon.com, Inc. Announces Proposed Offering of $13 Billion Convertible Senior Notes",
+      "source": "Business Wire（公司公告）",
+      "url": "https://www.businesswire.com/news/home/20261130750846/en/Amazon.com-Inc.-Announces-Proposed-Offering-of-%2413-Billion-Convertible-Senior-Notes",
+      "topic": "financing",
+      "importance": 4,
+      "direction": "risk_up",
+      "signal": "debt_yoy",
+      "summary": "亚马逊拟发行130亿美元2030年到期可转债，另有20亿超额配售权，据GeekWire为互联网泡沫后首次；今年已发约970亿普通债，长期债务约1810亿美元。",
+      "implication": "现金流最强的云厂商也要换渠道借钱，说明capex已超过经营现金流加普通债市场的承接能力；可转债面向对冲基金，利率低但带稀释，云厂商有息负债同比还会继续上升。"
+    },
+    {
+      "published": "2026-12-01",
+      "title": "SocGen prepares for slowdown in AI-driven data centre financing",
+      "source": "Reuters（The Star转载）",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/01/socgen-prepares-for-slowdown-in-ai-driven-data-centre-financing",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "法国兴业银行投行负责人称将收紧数据中心贷款条件、拒绝部分交易，并跟随其他银行折价卖出部分敞口；该行今年数据中心融资72亿欧元，过半已转售。",
+      "implication": "银行从“发放后转售”转向主动收紧，数据中心项目的融资成本会上升；不过该行敞口仅占1.1%、七成贷给云厂商，压力先落在开发商和新云身上。"
+    },
+    {
+      "published": "2026-12-01",
+      "title": "Alphabet-tied prepay deal cut to $2 billion",
+      "source": "Bond Buyer",
+      "url": "https://www.bondbuyer.com/news/alphabet-tied-prepay-deal-cut-to-2-billion",
+      "topic": "financing",
+      "importance": 2,
+      "direction": "risk_up",
+      "summary": "高盛承销、以Alphabet为资金接收方的预付能源市政债，两周前因需求疲弱推迟后，规模由30亿美元缩减到20亿美元，分三档发行。",
+      "implication": "连谷歌相关的结构化融资都要缩量，说明市场对AI相关债券的胃口在变小；规模本身不大，影响限于融资成本信号。"
+    },
+    {
+      "published": "2026-12-01",
+      "title": "Big Tech's AI spending will surpass $1 trillion next year. Moody's has a warning for the lenders",
+      "source": "Quartz（援引穆迪、彭博）",
+      "url": "https://qz.com/moodys-ai-spending-trillion-2027-lender-risks-120126",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "risk_up",
+      "signal": "capex_vs_ocf",
+      "summary": "穆迪预计五大云厂商加CoreWeave明年capex超1万亿美元；今年约8000亿，高于派息后现金流6440亿，另有2.8万亿美元承诺未计入负债。",
+      "implication": "评级机构确认投资已超过自有现金流，新增风险转给银行和私募信贷；穆迪同时说明年算力需求不会降，问题是融资成本上升后谁先放慢。"
+    },
+    {
+      "published": "2026-12-01",
+      "title": "Hut 8 Signs 18-Year, $7.2 Billion Lease with a Developer of Frontier AI Models and Launches Its First In-House AI Data Center Build-Out",
+      "source": "Hut 8（PR Newswire）",
+      "url": "https://www.prnewswire.com/news-releases/hut-8-signs-18-year-7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its-first-in-house-ai-data-center-build-out-302953517.html",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "Hut 8与一家前沿模型开发商签下18年、72亿美元租约，用约200兆瓦已并网电力，目标2027年二季度建成；公司AI租约基本合同额增26%至354亿美元。",
+      "implication": "AI实验室仍在签长期租约锁定已通电的场地，说明电力约束下的有效需求没有消失；但租户身份未披露，若是融资吃紧的实验室，租约信用取决于其后续募资。"
+    },
+    {
+      "published": "2026-12-01",
+      "title": "Consumer advocates ask US to delay PJM capacity auction over data center demand",
+      "source": "Reuters（Investing.com转载）",
+      "url": "https://www.investing.com/news/commodities-news/consumer-advocates-ask-us-to-delaypjm-capacity-auction-over-data-center-demand-5056908",
+      "topic": "demand",
+      "importance": 2,
+      "direction": "risk_up",
+      "summary": "马里兰等五州消费者代表向FERC起诉，要求推迟PJM12月容量拍卖，称数据中心负荷预测过时、投机，未反映近期预期需求大幅下调的报道；PJM反对推迟。",
+      "implication": "电网层面开始质疑数据中心需求会不会全部兑现，这是需求预测被夸大的早期信号；但目前只是诉求，PJM用电缺口仍在推高容量价格。"
+    }
+  ]
+}
