@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T08:40:00+08:00",
+  "window": "2026-11-30 至 2026-12-01",
+  "assessment": {"level": 4, "reason": "维持规则值4级（七日净方向+0.443，权重44）：本次9条里风险上升4条，集中在存储涨价放缓和新云加杠杆（Crux增贷、CoreWeave贷款缩量折价），昆士兰暂停Anthropic项目属审批阻力；反面证据是韩国11月芯片出口同比增265%这一官方硬数据，以及Anthropic重回100美元、以色列20万卡订单。数据面价格层仍触发（NVDA回撤约36%）、需求层正常，黄仁勋本周国会问询和12月9日议息仍是风险，没有理由上调或下调。"},
+  "items": [
+    {
+      "published": "2026-11-30",
+      "title": "DRAM Price Growth Slows to 1.8% in November as NAND Falls First Time in 23 Months",
+      "source": "Seoul Economic Daily（援引DRAMeXchange）",
+      "url": "https://en.sedaily.com/market/2026/11/30/dram-price-growth-slows-to-18-percent-in-november-as-nand",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "DRAMeXchange称11月DDR4合约价28美元，环比仅涨1.8%；MLC NAND跌8%，为23个月来首跌。韩国10月芯片库存同比增32.9%。",
+      "implication": "通用存储涨价动能明显减弱，TrendForce把云厂商现金流瓶颈和新云融资收缩列为2027年DRAM需求风险；但HBM和DDR5仍紧，过半产能锁在长约里，跌价暂时只在旧制程产品上。"
+    },
+    {
+      "published": "2026-12-01",
+      "title": "Korean exports hit record $1.05 trillion through November on chip boom",
+      "source": "Chosunbiz",
+      "url": "https://biz.chosun.com/en/en-policy/2026/12/01/CYE2ESDEFVHDHHOL6BQDXPMUXQ/",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "韩国11月出口1216亿美元、同比增100.2%，高于路透调查的96.8%；半导体出口630亿美元、同比增264.9%，连续三个月超500亿。",
+      "implication": "官方出货数据说明AI存储需求到11月仍在加速，和股价腰斩形成反差；不过出口额主要由涨价推动，和同月合约价涨幅放缓、库存上升一起看，量价最强的阶段可能已经在眼前。"
+    },
+    {
+      "published": "2026-11-30",
+      "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+      "source": "NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "topic": "nvidia",
+      "importance": 3,
+      "direction": "neutral",
+      "summary": "英伟达要求美国以外的新云厂商使用Fleet Intelligence核验芯片身份和位置，全球执行商务部远程访问新规，并新设首席合规官等三个职位。",
+      "implication": "主动收紧合规能降低国会追责和更严新规的尾部风险，但海外新云拿卡多了一道门槛，二线需求会更慢；路透指出三个新职位都向黄仁勋汇报，治理疑虑没有消除。"
+    },
+    {
+      "published": "2026-12-01",
+      "title": "Crux AI seeks to expand $22B AI chips loan to $29B - report",
+      "source": "Investing.com（援引彭博）",
+      "url": "https://www.investing.com/news/stock-market-news/crux-ai-seeks-to-expand-22b-ai-chips-loan-to-29b--report-5056603",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "据彭博，黑石和Alphabet支持的新云Crux AI正与银行商谈把购买谷歌TPU的220亿美元贷款扩大到最多290亿，以芯片和客户合同作抵押。",
+      "implication": "芯片抵押贷款从英伟达GPU扩展到TPU，新云仍在加杠杆扩张；目前只是商谈，银行能否增贷是检验信贷市场对AI算力胃口的指标。"
+    },
+    {
+      "published": "2026-11-30",
+      "title": "CoreWeave Kicks Off Sale of $4.3 Billion Loan Tied to Meta",
+      "source": "Bloomberg（Yahoo Finance转载）",
+      "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-kicks-off-sale-4-131011926.html",
+      "topic": "financing",
+      "importance": 2,
+      "direction": "risk_up",
+      "summary": "大摩和三菱日联启动CoreWeave六年期43亿美元GPU抵押贷款，SOFR+325基点、折价98.5–99发行，规模小于上周的45亿；其2032年债低于75美分。",
+      "implication": "这是11月26日已收录交易的正式发行：规模缩小、折价发行，说明投资人只认Meta合同的信用，不认CoreWeave本身；周四截止认购，能否足额是本周新云融资的风向标。"
+    },
+    {
+      "published": "2026-12-01",
+      "title": "Anthropic’s stock closes at above $100 per share",
+      "source": "The Hill",
+      "url": "https://thehill.com/newsletters/business-economy/6249707-anthropics-stock-closes-at-above-100-per-share/",
+      "topic": "financing",
+      "importance": 2,
+      "direction": "risk_down",
+      "summary": "Anthropic周一收106.45美元、涨近16%，首次收在100美元上方；同日阿莫代称下一代模型预训练推迟到1月，MSCI将其纳入指数。",
+      "implication": "股价较发行价高出约28%，12月15日首批解禁前的抛压和再融资压力减轻；预训练推迟六周会让部分算力采购顺延，但不改变全年需求。"
+    },
+    {
+      "published": "2026-11-30",
+      "title": "Australian state pauses Anthropic's big data centre application until 2027",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/australian-state-pauses-anthropics-big-data-centre-application-until-2027-2026-11-30/",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "昆士兰州政府要求地方议会暂停审批以Anthropic为锚定租户的1.44吉瓦数据中心60个工作日，以制定用电用水规则；近600份公众意见反对或要求推迟。",
+      "implication": "居民反对和电力用水约束开始在审批层面拖慢大型项目，这类阻力在美国之外也在扩散；推迟的是2027年后的产能，不影响当前订单。"
+    },
+    {
+      "published": "2026-12-01",
+      "title": "SpaceX to use Bloom fuel cells for Texas AI data center, Bloomberg News reports",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/",
+      "topic": "demand",
+      "importance": 2,
+      "direction": "neutral",
+      "summary": "据彭博援引得州环保许可申请，SpaceX计划在Starbase数据中心安装约4.3吉瓦Bloom燃料电池，用于训练其轨道数据中心项目的AI模型。",
+      "implication": "大型AI园区继续绕开电网自建燃气发电，说明电力不是硬上限，但成本更高；这只是许可申请，SpaceX本身大量依赖债务和证券化融资，项目能否落地还要看资金。"
+    },
+    {
+      "published": "2026-12-01",
+      "title": "Nvidia and partners to deploy over 200,000 AI chips at data centers in Israel by 2030",
+      "source": "The Times of Israel",
+      "url": "https://www.timesofisrael.com/nvidia-and-partners-to-deploy-over-200000-ai-chips-at-data-centers-in-israel-by-2030/",
+      "topic": "demand",
+      "importance": 2,
+      "direction": "risk_down",
+      "summary": "英伟达称Crusoe、Nebius等四家公司已购入芯片，将在2030年前分批在以色列部署逾20万张GPU，未披露金额，估计达数十亿美元。",
+      "implication": "主权AI需求继续给英伟达提供美国云厂商之外的订单来源；但分四年交付，买方多是本身依赖融资的新云，对近期收入的贡献有限。"
+    }
+  ]
+}
