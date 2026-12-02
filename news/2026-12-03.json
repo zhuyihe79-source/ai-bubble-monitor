@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T08:20:00+08:00",
+  "window": "2026-12-02 至 2026-12-03",
+  "assessment": {
+    "level": 4,
+    "reason": "传票事件把阶段打回价格回调，但司法部称英伟达仅为证人，同日ChatGPT付费破亿、两笔电力长约和CoreWeave贷款超购构成对冲，净方向仅+0.15，维持规则值4级。"
+  },
+  "items": [
+    {
+      "published": "2026-12-02",
+      "title": "DOJ Sent Nvidia Subpoenas for Help in Chip Smuggling Probes",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes",
+      "topic": "nvidia",
+      "importance": 5,
+      "direction": "risk_up",
+      "summary": "彭博称司法部近几周就芯片走私中国调查向英伟达发传票协查，股价跌3.2%收151.72美元，回撤再破35%触发线，看板阶段退回价格回调。",
+      "implication": "监管压力从国会听证升级到司法协查；司法部长布兰奇称英伟达是证人非目标，但市场重新为管制风险定价，直接改变看板阶段。"
+    },
+    {
+      "published": "2026-12-01",
+      "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+      "topic": "nvidia",
+      "importance": 2,
+      "direction": "neutral",
+      "summary": "英伟达与Cerebras合作，把英伟达系统与Cerebras硬件配对加速智能体推理，今年内上线，未来接入Vera Rubin芯片。",
+      "implication": "英伟达把SRAM路线的新势力纳入自家生态，竞争威胁被合作化解，但HBM之外的推理路线正在成形。"
+    },
+    {
+      "published": "2026-12-02",
+      "title": "Micron CEO: Memory Supply Shortage to Last Into 2028",
+      "source": "Nasdaq",
+      "url": "https://www.nasdaq.com/articles/micron-ceo-memory-supply-shortage-last-2028",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "美光CEO在行业会议上表示存储供应短缺将持续到2028年，当天美光股价上涨。",
+      "implication": "供给紧张预期再延长一年，说明当前需求不是短期冲量，存储厂定价权延续。"
+    },
+    {
+      "published": "2026-12-02",
+      "title": "Memory Inventories Fall Below 10 Days; Samsung HBM Prices Seen Up 150% in 2027",
+      "source": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/business/2026/12/02/memory-inventories-fall-below-10-days-samsung-hbm-prices",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "首尔经济：存储库存跌破10天；KB证券称三星HBM4以三家中最高价签约，明年HBM平均售价预计涨150%。",
+      "implication": "KB认为英伟达减少HBM层数是供给受限而非需求放缓；紧缺叙事盖过前一日NAND合约价转跌。"
+    },
+    {
+      "published": "2026-12-02",
+      "title": "CoreWeave speeds up $4.3 billion loan sale as orders top $8 billion - Bloomberg",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/coreweave-speeds-up-43-billion-loan-sale-as-orders-top-8-billion--bloomberg-5062226",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "彭博：CoreWeave 43亿美元芯片抵押贷款认购超80亿美元，认购截止提前五小时到周四中午，股价涨2.1%。",
+      "implication": "贷款需求近两倍覆盖，说明数据中心信贷还没有关闸，与同日STT贷款延期形成分化。"
+    },
+    {
+      "published": "2026-12-02",
+      "title": "KKR-Backed Data Center Firm's $2.4 Billion Loan Sale Faces Delay",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/kkr-backed-data-center-firm-s-2-4-billion-loan-sale-faces-delay",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "彭博：KKR持有的新加坡数据中心商STT GDC约24亿美元贷款银团筹组延期，银行对AI相关融资审查趋严。",
+      "implication": "数据中心贷款难卖从美国扩散到亚洲，信贷分化在扩大。"
+    },
+    {
+      "published": "2026-12-02",
+      "title": "Analysis-AI debt selloff exposes growing divide in financing its growth",
+      "source": "Reuters",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/02/analysis-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "路透分析LSEG数据：数据中心项目债券利差三个月中位数走阔118个基点，同期大型云厂商仅18基点、芯片商30基点。",
+      "implication": "信用市场在惩罚靠未来收入借钱的一方，融资层压力继续累积，与看板融资层触发一致。"
+    },
+    {
+      "published": "2026-12-02",
+      "title": "Salesforce (CRM) Q3 earnings report 2027",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "Salesforce三季度营收116亿美元增13%、cRPO 336亿增14%，但四季度营收和利润指引低于预期，盘后跌超10%。",
+      "implication": "企业级AI软件的变现仍撑不起指引，需求裂缝出现在应用层，基础设施层订单暂未受影响。"
+    },
+    {
+      "published": "2026-12-02",
+      "title": "ChatGPT hits 100 million paid users and expands its Dots agent as it battles for AI market share",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/chatgpt-hits-100-million-paid-users-2026-12",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "Business Insider：OpenAI在Dots智能体扩展发布会上披露，ChatGPT付费用户已突破1亿。",
+      "implication": "付费订阅上亿是消费级AI需求最硬的公开数据点之一，直接反驳需求转弱叙事。"
+    },
+    {
+      "published": "2026-12-02",
+      "title": "Williams Expands Power Platform with 2.5-Gigawatt Project",
+      "source": "Williams",
+      "url": "https://investor.williams.com/news-releases/news-release-details/williams-expands-power-platform-25-gigawatt-project",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "Williams与一家投资级云厂商签20年协议，在得州建设2.5吉瓦Project Argo燃气发电项目，2028年四季度首次供电。",
+      "implication": "云厂商用20年长约锁定电力，电力供给落地在加速，瓶颈叙事被对冲。"
+    },
+    {
+      "published": "2026-12-02",
+      "title": "Vistra and Diamondback partner with KKR unit on $2.3 billion Texas data center",
+      "source": "Investing.com",
+      "url": "https://uk.investing.com/news/stock-market-news/vistra-and-diamondback-partner-with-kkr-unit-on-23-billion-texas-data-center-5014268",
+      "topic": "demand",
+      "importance": 2,
+      "direction": "risk_down",
+      "summary": "路透：Vistra与Diamondback联合KKR旗下Helix投资23亿美元在得州建电力项目，专供AI数据中心。",
+      "implication": "油气和电力企业直接进入AI供电，电力缺口正在吸引新资本进入。"
+    }
+  ]
+}
