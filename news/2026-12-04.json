@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T07:55:00+08:00",
+  "window": "2026-12-02 至 2026-12-04",
+  "assessment": {
+    "level": 4,
+    "reason": "听证会首次承认芯片走私、10-Q延迟与SEC调查报道延续监管压力，但CoreWeave认购超100亿、谷歌170亿新园区、存储多年长约等需求证据形成对冲，净方向仅+0.12；规则值因12月2日传票（重要性5）保底4级，维持4级。"
+  },
+  "items": [
+    {
+      "published": "2026-12-03",
+      "title": "Nvidia CEO Jensen Huang Senate testimony recap",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+      "topic": "nvidia",
+      "importance": 4,
+      "direction": "risk_up",
+      "summary": "黄仁勋在参院银行委员会作证3.5小时，首次公开承认英伟达先进AI芯片被走私到中国；两党议员计划扩大调查，加列戈斥其“出卖了国家”。",
+      "implication": "监管从司法协查升级为国会正式调查，出口管制立法收紧概率上升；NVDA当天仅跌0.8%，市场暂未按最坏情形定价。"
+    },
+    {
+      "published": "2026-12-02",
+      "title": "Nvidia CFO says 10-Q delayed for ‘more diligence’",
+      "source": "CFO Dive",
+      "url": "https://www.cfodive.com/news/nvidia-cfo-says-10q-delayed-diligence-sec-legal-regulation/876058/",
+      "topic": "nvidia",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "英伟达推迟提交三季度10-Q以做“更多尽职审查”，背景是领导层动荡和据报道的SEC会计调查；申报截止日为12月4日，EDGAR暂未见文件。",
+      "implication": "核心公司财报文件延迟叠加SEC调查报道，治理与披露风险上升；CFO称申报已接近完成。"
+    },
+    {
+      "published": "2026-12-02",
+      "title": "Nvidia CFO says ‘everything still intact’ in first public remarks since Jensen Huang’s return",
+      "source": "Reuters",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-cfo-says-everything-still-182011308.html",
+      "topic": "nvidia",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "路透：克雷斯在黄仁勋复职后首次公开表态，称增长计划不变、需求仍超过供给，看不到大科技AI支出在2027或2028年见顶的迹象。",
+      "implication": "管理层对需求延续性的最直接表态，部分对冲监管负面；但属口头保证，无新订单数字支撑。"
+    },
+    {
+      "published": "2026-12-03",
+      "title": "CoreWeave Lowers $4.3 Billion Loan Cost on Strong Investor Demand",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/coreweave-cuts-4-3-billion-loan-cost-as-orders-top-10-billion",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "彭博：CoreWeave 43亿美元投资级贷款认购超100亿美元，定价收窄25个基点至基准利率加3个百分点，发行价98.75美分。",
+      "implication": "有芯片抵押和Meta合同背书的信贷需求强劲，融资分化中“好资产”端继续宽松，昨日超购80亿的势头增强。"
+    },
+    {
+      "published": "2026-12-03",
+      "title": "ByteDance’s Brazil Data Center Loan Delayed as US Tightens AI Chip Controls",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/bytedance-s-brazil-data-center-push-hits-snag-after-us-crackdown",
+      "topic": "financing",
+      "importance": 2,
+      "direction": "risk_up",
+      "summary": "彭博：受美国新出口管制影响，银行重新评估字节跳动巴西数据中心12亿美元项目贷款，其中国以外最大数据中心计划遇阻。",
+      "implication": "芯片管制的外溢效应开始干扰非美国主体的数据中心融资，信贷审查从美国扩散到拉美项目。"
+    },
+    {
+      "published": "2026-12-03",
+      "title": "C3.ai stock plummets after AI software maker pulls revenue guidance",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/article/c3ai-stock-plummets-after-ai-software-maker-pulls-revenue-guidance-165606947.html",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "C3.ai撤回全年营收指引，股价盘中跌超三成；公司此前已裁员26%，转向C3 Code编程工具谋生。",
+      "implication": "继Salesforce指引miss后又一家企业AI软件公司需求失速，应用层变现困境加深，但未触及基础设施订单。"
+    },
+    {
+      "published": "2026-12-03",
+      "title": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "谷歌宣布在佐治亚州哥伦比亚县投资170亿美元建设新数据中心园区，将创造450个长期运营岗位，并配套能源与电工培训投入。",
+      "implication": "云厂商仍在落地大额新园区，资本开支没有收缩迹象，与需求层财报数据一致。"
+    },
+    {
+      "published": "2026-12-03",
+      "title": "Samsung, SK Hynix and Micron bet on long-term deals to protect profits",
+      "source": "DIGITIMES",
+      "url": "https://www.digitimes.com/news/a20261203VL228/samsung-sk-hynix-micron-price-demand.html",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "Digitimes：三星、海力士、美光借AI需求强劲与客户签订带价格保护和客户资金承诺的多年期供应协议，以降低存储业长期的盈利波动。",
+      "implication": "客户愿意为未来供给预付承诺，印证需求强度；厂商同时在景气高点对冲下一轮下行，周期意识浓厚。"
+    },
+    {
+      "published": "2026-12-03",
+      "title": "AI Servers Drain MLCCs as NVIDIA Rubin Uses 36% More Than Blackwell",
+      "source": "Chosun English",
+      "url": "https://www.chosun.com/english/industry-en/2026/12/03/QDL7GFRVYZDXXLSEAKKJYMBQZY/",
+      "topic": "memory",
+      "importance": 2,
+      "direction": "risk_down",
+      "summary": "朝鲜日报英文版：Rubin机柜MLCC用量比Blackwell多36%（每柜50–60万颗），AI服务器MLCC交期达40周；英伟达副总裁巴克称Rubin月产已超1000柜且仍在爬坡。",
+      "implication": "新平台量产爬坡与元件紧缺并存，短期印证AI硬件需求强度，供给瓶颈叙事延续。"
+    },
+    {
+      "published": "2026-12-03",
+      "title": "Dutch Lawmakers Urge US to Stop Bill Curbing ASML China Exports",
+      "source": "Bloomberg Law",
+      "url": "https://news.bloomberglaw.com/business-and-practice/dutch-lawmakers-urge-us-to-stop-bill-curbing-asml-china-exports",
+      "topic": "memory",
+      "importance": 2,
+      "direction": "risk_up",
+      "summary": "荷兰议会致信美国国会，要求阻止进一步限制ASML对华出口的MATCH法案，称其胁迫盟友、加速中国自给；该法案或影响ASML约89亿欧元中国收入。",
+      "implication": "出口管制立法继续推进，设备链面临新限制风险；盟友公开反弹说明管制博弈在扩大。"
+    }
+  ]
+}
