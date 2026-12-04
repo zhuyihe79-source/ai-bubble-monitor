@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T07:45:00+08:00",
+  "window": "2026-12-04 至 2026-12-05",
+  "assessment": {"level": 4, "reason": "维持4级：传票与10-Q内控缺陷属同一治理主线被重复计权，OpenAI收入失速与甲骨文CDS同源，台积电2650亿扩产与海力士取消纽约厂构成供给端对冲，已公布财报的需求层尚未转弱。"},
+  "items": [
+    {
+      "published": "2026-12-05",
+      "title": "NVIDIA Corporation Form 12b-25 (NT 10-Q): Notification of Late Filing",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "topic": "nvidia",
+      "importance": 5,
+      "direction": "risk_up",
+      "summary": "英伟达提交12b-25推迟10-Q：董事会11月8日起调查黄仁勋与前销售总裁Puri，认定财务报告内控存在重大缺陷。",
+      "implication": "治理风险从调查升级为财报内控缺陷，若需重述或黄仁勋去职将冲击整个AI交易的定价锚。"
+    },
+    {
+      "published": "2026-12-04",
+      "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+      "source": "Wall Street Journal",
+      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+      "topic": "demand",
+      "importance": 4,
+      "direction": "risk_up",
+      "summary": "OpenAI 11月底年化收入约500亿美元，较内部四季度目标低近20%，与9月底基本持平，GPT-6.2发布后增长放缓。",
+      "implication": "最大算力买家收入失速是需求层第一道硬裂缝，甲骨文、CoreWeave等算力供应方连带重估。"
+    },
+    {
+      "published": "2026-12-05",
+      "title": "Oracle's five-year CDS widens to new peak, bond yield hits record high",
+      "source": "Reuters",
+      "url": "https://www.charlotteobserver.com/news/business/article318397176.html",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "甲骨文5年期CDS走阔21个基点至纪录384.87，2031年债收益率8.47%创新高，股价跌7.8%至三年多低点。",
+      "implication": "信用市场开始为OpenAI单一敞口定价违约风险，AI债务链压力从股价传导到债价。"
+    },
+    {
+      "published": "2026-12-04",
+      "title": "SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say: Reuters",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/sk-hynix-drops-45-billion-factory-plan-in-upstate-new-york.html",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "SK海力士旗下Solidigm取消纽约州450亿美元NAND工厂计划，消息人士称因出口审批与中美摩擦受阻。",
+      "implication": "存储扩产更克制降低未来过剩风险，但地缘摩擦正在抬高供应链成本。"
+    },
+    {
+      "published": "2026-12-05",
+      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "台积电亚利桑那第五厂奠基，宣布追加1000亿美元、总投资达2650亿美元，特朗普与库克、苏姿丰等出席。",
+      "implication": "先进制程扩产按计划推进，供给瓶颈缓解支撑投资延续，对泡沫判断偏中性偏多。"
+    },
+    {
+      "published": "2026-12-05",
+      "title": "TeraWulf Sinks 13% on $5 Billion Anthropic Bond Plan: CFO Says Lease Is \"Backstopped by Google\"",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/terawulf-sinks-13-5-billion-164116791.html",
+      "topic": "financing",
+      "importance": 2,
+      "direction": "risk_up",
+      "summary": "TeraWulf计划发债50亿美元为肯塔基州Anthropic数据中心融资，CFO称租约由谷歌兜底，股价当日跌约13%。",
+      "implication": "AI数据中心继续靠举债扩张，但投资者对新增杠杆的容忍度在下降。"
+    },
+    {
+      "published": "2026-12-05",
+      "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling",
+      "source": "Reuters",
+      "url": "https://www.usnews.com/news/world/articles/2026-12-04/trump-says-told-republicans-to-do-what-they-want-to-do-on-nvidias-huang",
+      "topic": "nvidia",
+      "importance": 2,
+      "direction": "neutral",
+      "summary": "特朗普表态支持黄仁勋，称已告诉共和党人'想怎么做就怎么做'，未出面阻止国会对英伟达的施压。",
+      "implication": "白宫背书有限，国会与司法部的调查动能不会因政治表态而减弱。"
+    },
+    {
+      "published": "2026-12-04",
+      "title": "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "topic": "demand",
+      "importance": 2,
+      "direction": "neutral",
+      "summary": "美国11月非农就业意外减少6000人、预期为增8.6万，失业率降至4.0%，时薪环比涨0.2%。",
+      "implication": "加息预期降温缓解贴现率压力，但若增长放缓传导到企业IT预算则伤及AI需求，方向两可。"
+    }
+  ]
+}
