@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T07:55:00+08:00",
+  "window": "2026-12-05 至 2026-12-06",
+  "assessment": {"level": 4, "reason": "维持4级：SpaceX租赁与Meta-TPU属循环融资与去英伟达化既有主线，Ramp数据与OpenAI收入失速同源，TrendForce下修是预测而非公司指引，AWS锁定HBM4构成需求端对冲，财报层需求未转弱。"},
+  "items": [
+    {
+      "published": "2026-12-05",
+      "title": "Space Exploration Technologies Corp. Form 8-K: Creation of a Direct Financial Obligation (Master Equipment Lease Agreement)",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+      "topic": "financing",
+      "importance": 4,
+      "direction": "risk_up",
+      "summary": "SpaceX于12月1日与Apollo旗下实体签署GPU租赁主协议：对方将斥资至多约513亿美元购入GPU pods回租给SpaceX，单批租约约5年、按季付租，利率约8.28%。",
+      "implication": "又一宗表外租赁为AI算力加杠杆，8.28%的融资成本说明AI债务链定价仍在高位，回调中这类刚性承诺会放大亏损。"
+    },
+    {
+      "published": "2026-12-02",
+      "title": "Meta Nears Deal to Lease AI Chips From Google-Blackstone Venture",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture",
+      "topic": "nvidia",
+      "importance": 4,
+      "direction": "risk_up",
+      "summary": "据彭博报道，Meta接近从Blackstone与Alphabet支持的Crux AI租用约375MW谷歌TPU（五年期、占其明年可租容量75%），另有规模相近的Google Cloud交易，两宗各达数百亿美元。",
+      "implication": "英伟达最大客户之一转向谷歌TPU规模化租赁，芯片竞争从传闻变成数百亿美元级订单，同时私募资本再添一层循环融资。"
+    },
+    {
+      "published": "2026-12-04",
+      "title": "Tighter US Chip Export Controls and Midterm Election Outcomes Introduce Uncertainties in Data Center Construction, Weighing on AI Supply Chain Growth, Says TrendForce",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261204-13338.html",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "TrendForce将2027年AI服务器出货增速从36%下调至近30%、2028年约10%；BIS新规限制芯片与服务器出口并封堵第三国转运与算力租赁，前九大CSP capex预估同步下修。",
+      "implication": "主流研究机构首次正式下修AI硬件出货曲线，若CSP财报跟进下修capex将直接触发需求层信号。"
+    },
+    {
+      "published": "2026-12-05",
+      "title": "Falling AI token prices squeeze revenue as top 1% of businesses drive spending",
+      "source": "TokenPost",
+      "url": "https://www.tokenpost.com/news/business/69503",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "据Ramp联合CEO Glyman在雅虎财经12月4日采访中说，截至11月27日当周企业每token支出降10.6%、需求增8.1%，AI实验室收入不升反降；前1%客户贡献约80%支出。",
+      "implication": "与OpenAI收入失速相互印证：降价换量未带来总支出增长，且企业需求高度集中于少数大客户。"
+    },
+    {
+      "published": "2026-12-04",
+      "title": "AWS in talks with Samsung, SK Hynix for next-gen HBM",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html",
+      "topic": "memory",
+      "importance": 2,
+      "direction": "risk_down",
+      "summary": "据DigiTimes援引韩国媒体报道，AWS正与三星电子、SK海力士洽谈为自研Trainium4加速器供应HBM4/HBM4E。",
+      "implication": "云厂商为下一代自研芯片提前锁定HBM供应，说明扩产与采购计划仍在推进，需求端未见退缩。"
+    },
+    {
+      "published": "2026-12-04",
+      "title": "Amazon, QTS sign state agreements to advance regional data center plans",
+      "source": "Standard Speaker",
+      "url": "https://www.standardspeaker.com/2026/12/04/amazon-qts-sign-state-agreements-to-advance-regional-data-center-plans/",
+      "topic": "demand",
+      "importance": 2,
+      "direction": "neutral",
+      "summary": "亚马逊与QTS签署宾州DEP的GRID同意协议，就能源可负担、环保、用工与社区承诺接受约束，以推进Luzerne与Schuylkill两县数据中心项目，违约将被罚款。",
+      "implication": "州级监管开始把电价与环保约束写进数据中心落地条件，长期抬高合规成本，短期则为项目清障，方向两可。"
+    }
+  ]
+}
