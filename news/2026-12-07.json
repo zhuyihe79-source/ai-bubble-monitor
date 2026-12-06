@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T07:50:00+08:00",
+  "window": "2026-12-06 至 2026-12-07",
+  "assessment": {"level": 4, "reason": "维持4级：近7天两条重要性5（DOJ传票、10-Q内控缺陷）仍在窗口内，周末新增以司法部长\"无犯罪证据\"与Rubin量产爬坡两条风险下降为主，未改变OpenAI收入失速与AI债务链重新定价的主线。"},
+  "items": [
+    {
+      "published": "2026-12-06",
+      "title": "No evidence Huang, Nvidia committed crime but probe continues: Blanche",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+      "topic": "nvidia",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "司法部长布兰奇周日两档访谈称目前无证据显示黄仁勋或英伟达犯罪，称其为\"良好企业公民\"且在配合调查，但出口违规调查仍在继续。",
+      "implication": "对CEO个人的刑事尾部风险阶段性降温，但\"多项调查继续\"意味着监管主线没有解除。"
+    },
+    {
+      "published": "2026-12-01",
+      "title": "NVIDIA's Ian Buck: America's SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "source": "NVIDIA Blog",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "topic": "nvidia",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "补收12月1日GTC华盛顿：Ian Buck称Vera Rubin每月出货超1000个机柜、每兆瓦token产出为Grace Blackwell的10倍，DSX POD部署缩短至14天，富士康在休斯敦首家生产。",
+      "implication": "新平台量产爬坡与部署提速是供给端硬证据，与\"GPU堆在仓库卖不动\"的空头叙事相反。"
+    },
+    {
+      "published": "2026-12-05",
+      "title": "TSMC says it has not increased investment in Arizona factory",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/",
+      "topic": "memory",
+      "importance": 2,
+      "direction": "neutral",
+      "summary": "台积电向路透澄清：魏哲家在亚利桑那奠基仪式上宣布的1000亿美元属于已披露的2650亿美元总投资，并非追加；特朗普所称3650亿与事实不符。",
+      "implication": "所谓\"新增千亿\"是旧数字在政治场合的重述，美国扩产节奏没有变化，对capex判断无增量信息。"
+    },
+    {
+      "published": "2026-12-06",
+      "title": "China could gain ground as Samsung, SK hynix and Micron race to redesign DRAM",
+      "source": "Korea JoongAng Daily",
+      "url": "https://www.koreajoongangdaily.com/business/china-could-gain-ground-as-dram-makers-redesign-memory-cells/13008014",
+      "topic": "memory",
+      "importance": 2,
+      "direction": "neutral",
+      "summary": "韩国国家工程院在半导体论坛上称中国DRAM技术落后韩国两三年、韩方守势窗口约两年；4F²与3D DRAM架构转换或给长鑫存储缩小差距的机会。",
+      "implication": "存储进入架构转换期引入竞争变量，但两三年内对AI存储供需格局影响有限。"
+    }
+  ]
+}
