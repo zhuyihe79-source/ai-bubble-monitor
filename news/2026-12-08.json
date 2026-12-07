@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T08:10:00+08:00",
+  "window": "2026-12-07 至 2026-12-08",
+  "assessment": {
+    "level": 4,
+    "reason": "维持4级：规则值+0.17刚过偏高门槛，新增风险集中在英伟达治理与对华合规（CBS保密条款、股东诉讼）及OpenAI失速外溢（软银CDS），反面有CoreWeave股权融资与客户预付、三星四季度DRAM再涨约20%和万斯称黄仁勋不在调查之列，需求层财报仍未转弱。"
+  },
+  "items": [
+    {
+      "published": "2026-12-08",
+      "title": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week",
+      "source": "CBS News",
+      "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+      "topic": "nvidia",
+      "importance": 4,
+      "direction": "risk_up",
+      "summary": "CBS据中国监管文件称，英伟达2020年为获批收购Mellanox签保密条款：承诺持续对华供应GPU、不把其技术转回美国，总法律顾问上周向国会承认。",
+      "implication": "出口合规问题从个别经销商扩展到公司层面的对华承诺，强化国会立法收紧管制的动力，监管主线再升一级。"
+    },
+    {
+      "published": "2026-12-08",
+      "title": "Nvidia board sued by investor for rehiring Huang after affairs",
+      "source": "Bloomberg",
+      "url": "https://finance.yahoo.com/technology/articles/nvidia-board-sued-investor-rehiring-165322800.html",
+      "topic": "nvidia",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "一名英伟达股东起诉董事会违反受信义务，称在外部律所调查未结束时就让黄仁勋复职；当日NVDA收跌5.7%。",
+      "implication": "治理危机进入诉讼阶段，10-Q延迟与内控缺陷的法律成本和不确定性还会拖一段时间。"
+    },
+    {
+      "published": "2026-12-08",
+      "title": "Vance says US told Nvidia's Jensen Huang he is not under investigation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/vance-us-told-nvidias-jensen-huang-he-is-not-under-investigation-2026-12-07/",
+      "topic": "nvidia",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "副总统万斯称政府已告知黄仁勋本人不在调查之列，但同时敦促国会认真加强芯片出口管制。",
+      "implication": "继司法部长之后再降黄仁勋个人刑事风险，但\"加强管制\"表态意味着对华销售的政策风险反而在上升。"
+    },
+    {
+      "published": "2026-12-08",
+      "title": "Nvidia lawyer Tim Teter: 'I don't know what Jensen was thinking'",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
+      "topic": "nvidia",
+      "importance": 2,
+      "direction": "risk_up",
+      "summary": "众议院公布总法律顾问Teter作证记录：他称2025年10月封禁Megaspeed后立即告知黄仁勋，与黄的说法相矛盾。",
+      "implication": "管理层口径不一会延长调查和内控审查，属于既有治理主线的后续，单独分量有限。"
+    },
+    {
+      "published": "2026-12-08",
+      "title": "CoreWeave prices $3 billion equity offering to fund backlog through 2027",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/coreweave-prices-3-billion-equity-offering-fund-backlog-through-2027-2026-12-07/",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "CoreWeave以每股60美元向Jane Street发行30亿美元股票加认股权证，称融资合计超95亿、足以支撑2027年前积压订单，另有新客户预付超15亿。",
+      "implication": "以股权而非加杠杆补足资金缺口、并有客户预付，短期融资断裂风险下降；代价是稀释。"
+    },
+    {
+      "published": "2026-12-07",
+      "title": "AI Computing Neoclouds Set to Spend 40% Less on Data Center Woes",
+      "source": "Bloomberg",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ai-computing-neoclouds-set-spend-050400364.html",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "彭博行业研究把新云2027–2030年capex预测下调约40%至7548亿美元，预计云厂商与新云capex增速从2027年约40%降到2028年高个位数。",
+      "implication": "融资、许可和建设瓶颈开始压低远期投资路径；这是研究机构预测而非公司指引，但指向2028年英伟达需求放缓。"
+    },
+    {
+      "published": "2026-12-07",
+      "title": "Micron downgraded by Bernstein on expected DRAM chip pricing peak",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html",
+      "topic": "memory",
+      "importance": 2,
+      "direction": "risk_up",
+      "summary": "伯恩斯坦把美光降为与大市同步、目标价从1300砍到760美元，称DRAM和NAND价格6–12个月内见顶、2028年回归正常；保留三星和海力士跑赢评级。",
+      "implication": "卖方开始为存储周期见顶定价；属观点但与11月NAND首跌、TrendForce预测方向一致。"
+    },
+    {
+      "published": "2026-12-07",
+      "title": "Samsung Pushes for Another 20% DRAM Price Hike in Q4",
+      "source": "TechPowerUp",
+      "url": "https://www.techpowerup.com/355550/samsung-pushes-for-another-20-dram-price-hike-in-q4",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "据ETNews报道，三星四季度DRAM合约价环比再涨约20%，HBM与服务器DRAM涨幅最大；前三季度分别涨100%、30%、20%。",
+      "implication": "涨幅放缓但没停，AI服务器存储仍供不应求，与\"价格见顶\"的卖方观点形成对冲。"
+    },
+    {
+      "published": "2026-12-07",
+      "title": "SoftBank credit risk hits highest since 2009 on OpenAI concerns",
+      "source": "The Japan Times (Bloomberg)",
+      "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/softbank-credit-risk-highest/",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "据彭博报道，软银5年期CDS升至约585个基点、2009年8月以来最高，因OpenAI收入增长放缓令市场怀疑其巨额AI投入能否回收。",
+      "implication": "OpenAI失速正沿股东链传导到信用市场，和甲骨文CDS创纪录同源，是循环融资链条承压的又一证据。"
+    },
+    {
+      "published": "2026-12-08",
+      "title": "AI Data Center Developers Launch Junk Bond Sales as Investor Demand Returns",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/billions-of-ai-junk-bonds-on-deck-from-applied-digital-terawulf",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "neutral",
+      "summary": "据彭博，Applied Digital启动14.9亿美元垃圾债（Meta租约），TeraWulf拟发52.5亿（Anthropic租约），为9月来首批。",
+      "implication": "两个月停摆后高收益市场重开说明融资没有断，但定价利率将检验信用市场对AI租约的真实风险判断。"
+    },
+    {
+      "published": "2026-12-07",
+      "title": "Rising financing costs bite into markets",
+      "source": "BIS Quarterly Review",
+      "url": "https://www.bis.org/publications/qr-202612/rising-financing-costs-bite-markets",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "neutral",
+      "summary": "国际清算银行季报称云厂商2026年长期债发行量约为2023年的8倍，CDS涨幅集中在现金流弱、外部融资依赖高的云厂商和芯片公司，信用市场在区分AI借款人。",
+      "implication": "官方机构确认AI债务扩张和信用分化，但认为回调有序、对国债收益率影响有限，尚非系统性风险信号。"
+    },
+    {
+      "published": "2026-12-07",
+      "title": "Elon Musk Calls SpaceX's GPU Rental Offers 'Eye-Wateringly High' — Here's What CRWV And NBIS Are Charging",
+      "source": "Stocktwits (Yahoo Finance)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-calls-spacex-gpu-015357851.html",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "neutral",
+      "summary": "据SemiAnalysis数据，B300/GB300租赁合约价11月环比降约10%、为首次月降；马斯克同时称SpaceX大集群收到的租价报价\"高得离谱\"。",
+      "implication": "新供给缓解了小规模短租紧张，但大集群仍抢手；算力价格分化，不足以说明需求转弱。"
+    }
+  ]
+}
