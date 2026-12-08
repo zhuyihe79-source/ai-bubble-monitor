@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:30:00+08:00",
+  "window": "2026-12-08 至 2026-12-09",
+  "assessment": {
+    "level": 4,
+    "reason": "维持4级：规则值+0.32，新增风险仍集中在英伟达对华合规与治理主线（司法部首宗Megaspeed转运起诉、董事会考虑10-Q再延期）和电源审批放缓；反面有鸿海11月营收同比+49%、DDR5基板再涨价等硬数据，需求层财报未转弱，故不上调。"
+  },
+  "items": [
+    {
+      "published": "2026-12-08",
+      "title": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+      "source": "U.S. Department of Justice",
+      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "topic": "nvidia",
+      "importance": 4,
+      "direction": "risk_up",
+      "summary": "司法部公布替代起诉书，指控中国籍商人邵书伟代Megaspeed融资采购含英伟达GPU的服务器并转运中国，FBI称涉数十亿美元；为首宗英伟达GPU转运刑案。",
+      "implication": "Megaspeed渠道由调查升级为刑事起诉，国会与出口管制压力继续加码；英伟达本身未被列为被告，冲击主要在监管和治理层面。"
+    },
+    {
+      "published": "2026-12-08",
+      "title": "Nvidia directors mull further delay in filing earnings report, Semafor says",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/nvidia-races-meet-earnings-report-deadline-directors-mull-further-delay-semafor-2026-12-08/",
+      "topic": "nvidia",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "据Semafor报道、路透转述，部分英伟达董事不愿赶12-09的10-Q宽限期截止，希望多花时间处理财报与内控问题；逾期可能影响融资渠道和1500亿美元回购。",
+      "implication": "若10-Q二次逾期，治理问题从内控缺陷延伸到申报合规，重述和融资受限的尾部风险上升。"
+    },
+    {
+      "published": "2026-12-08",
+      "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html",
+      "topic": "nvidia",
+      "importance": 2,
+      "direction": "neutral",
+      "summary": "据CNBC消息人士，BIS新规抬高海外合规成本后，部分英伟达芯片卖家优先卖给美国数据中心，两笔各约7500万美元的B300订单被要求部署在美国。",
+      "implication": "管制把供给向美国云厂商倾斜，海外新云拿货变难；总需求未必减少，但分布和定价在变。"
+    },
+    {
+      "published": "2026-12-08",
+      "title": "Applied Digital Announces Pricing of $1.49 Billion of Senior Secured Notes to Fund a Data Center at Delta Forge 1",
+      "source": "Applied Digital (GlobeNewswire)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417805/0/en/applied-digital-announces-pricing-of-1-49-billion-of-senior-secured-notes-to-fund-a-data-center-at-delta-forge-1.html",
+      "topic": "financing",
+      "importance": 2,
+      "direction": "neutral",
+      "summary": "Applied Digital子公司定价14.9亿美元8.5%有担保债（2031年到期，发行价95.607），为Meta租用的150MW数据中心楼融资。",
+      "implication": "AI垃圾债窗口重开且顺利定价，但单体项目债需折价发行，融资成本明显高于投资级，资金愿意来但要高价。"
+    },
+    {
+      "published": "2026-12-08",
+      "title": "Voter Concerns Likely to Slow Data Centers, Wirth Says",
+      "source": "Bloomberg (via Rigzone)",
+      "url": "https://www.rigzone.com/news/wire/voter_concerns_likely_to_slow_data_centers_wirth_says-08-dec-2026-185265-article/",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "雪佛龙CEO沃斯称民主党中期选举获胜可能放慢美国数据中心建设；为微软供电的2.67GW燃气电厂Kilby项目仍在等最终许可。",
+      "implication": "选民对电价和用地的反弹从地方禁令扩散到大型配套电源审批，数据中心交付延迟风险上升。"
+    },
+    {
+      "published": "2026-12-05",
+      "title": "Hon Hai posts record November sales on strong cloud demand",
+      "source": "Focus Taiwan (CNA)",
+      "url": "https://focustaiwan.tw/business/202612050011",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "鸿海11月营收1.26万亿新台币，同比+49.3%创同期新高，云端与网络事业环比大增；公司预计四季度营收环比、同比都将显著增长。",
+      "implication": "AI服务器出货的月度硬数据仍强，需求层没有跟着股价转弱。"
+    },
+    {
+      "published": "2026-12-08",
+      "title": "What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026",
+      "source": "Stripe / OpenRouter",
+      "url": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "neutral",
+      "summary": "OpenRouter年报：一年处理3.13千万亿token，周用量从5.4万亿增至250万亿；智能体占79%，付费token均价降84%至0.14美元/百万。",
+      "implication": "用量爆发验证推理需求，但单价下降更快、开源模型占比上升，收入增长远慢于算力消耗，变现压力仍在。"
+    },
+    {
+      "published": "2026-12-07",
+      "title": "Samsung, SK hynix to pay more for memory substrates as AI demand grows",
+      "source": "The Korea Herald",
+      "url": "https://www.koreaherald.com/article/10961395",
+      "topic": "memory",
+      "importance": 2,
+      "direction": "risk_down",
+      "summary": "据韩国业内消息，三星同意把DDR5封装基板采购价再提约15%，海力士也在谈涨价；两家上半年已涨10–15%，供应商在谈长约。",
+      "implication": "常规服务器DRAM供应链仍紧，说明AI服务器内存需求扎实，但也在推高成本。"
+    },
+    {
+      "published": "2026-12-08",
+      "title": "Stifel cuts Micron stock price target to $1,000 on NAND pressure",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/analyst-ratings/stifel-cuts-micron-stock-price-target-to-1000-on-nand-pressure-93CH-5072951",
+      "topic": "memory",
+      "importance": 2,
+      "direction": "risk_up",
+      "summary": "Stifel把美光目标价从1500降至1000美元，称近一月NAND现货承压、手机与中国云厂商需求转弱，明年NAND合约价或持平或下跌；DRAM仍偏紧。",
+      "implication": "存储周期的裂缝先出现在NAND和非AI需求，AI相关DRAM尚未松动。"
+    }
+  ]
+}
