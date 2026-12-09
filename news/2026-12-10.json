@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T08:00:00+08:00",
+  "window": "2026-12-09 至 2026-12-10",
+  "assessment": {
+    "level": 4,
+    "reason": "维持4级：规则值+0.34；新增风险集中在英伟达治理与出口合规同一事件族（10-Q披露多机构调查与潜在罚款）、加息和存储现货崩落，需求端有博通AI收入+245%与三星DRAM合约再涨20%两件硬证据对冲；融资端本次未找到有分量的正面证据，故不上调。"
+  },
+  "items": [
+    {
+      "published": "2026-12-09",
+      "title": "Nvidia flags probes, lawsuits, possible export penalties in delayed filing",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/",
+      "topic": "nvidia",
+      "importance": 4,
+      "direction": "risk_up",
+      "summary": "英伟达在宽限期最后一天提交10-Q，未重述、内控缺陷不影响已公布业绩；但披露SEC、司法部、商务部及多州就Megaspeed相关事项调查，台湾出货审查可能带来重大罚款。",
+      "implication": "按时提交消除了申报层面的尾部风险，但公司首次在正式文件中承认出口管制罚款风险，治理主线从内部调查升级为多机构执法，法律敞口开始可量化。"
+    },
+    {
+      "published": "2026-12-09",
+      "title": "NVIDIA Corporation Form 8-K: Executive compensation changes",
+      "source": "SEC EDGAR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+      "topic": "nvidia",
+      "importance": 2,
+      "direction": "neutral",
+      "summary": "8-K披露：黄仁勋辞职时被没收约1.89亿美元未归属股权；复职后年薪降至1美元，FY2028前不参加现金激励、2027年3月不获新股权授予，另向Kress等四名高管授予留任股权。",
+      "implication": "董事会以薪酬形式把治理追责制度化，黄仁勋留任但权力受约束；属治理危机的收尾动作，不改变基本面。"
+    },
+    {
+      "published": "2026-12-09",
+      "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
+      "source": "Broadcom (PRNewswire)",
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026",
+      "topic": "nvidia",
+      "importance": 4,
+      "direction": "risk_down",
+      "summary": "博通FY26Q4营收354.4亿美元、同比+97%超预期，AI半导体收入223亿、同比+245%；FY27Q1指引约387亿（同比+100%），其中AI半导体约260亿，盘后涨约2.4%。",
+      "implication": "定制芯片大客户（Anthropic、OpenAI、Meta、谷歌）订单加速，是英伟达之外需求层最直接的硬证据，与OpenAI收入失速形成对冲。"
+    },
+    {
+      "published": "2026-12-09",
+      "title": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "美联储以12比0加息25基点至4–4.25%，为2026年第二次加息；声明称资本开支强劲、通胀仍高，据报点阵图指向2027年继续加息。",
+      "implication": "加息周期延续直接抬高CoreWeave、甲骨文等AI债务链的融资成本和贴现率，利率层警戒短期难解。"
+    },
+    {
+      "published": "2026-12-09",
+      "title": "[Insights] Memory Spot Price Update: 512Gb TLC NAND Wafer Spot Prices Tumble 20.46% Amid Inventory Sell-Offs",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs/",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "TrendForce：512Gb TLC NAND晶圆现货价一周暴跌20.46%至10.07美元，年末清库存叠加贸易商资金压力抛售；DDR5现货开始小幅回落，DDR4与RDIMM跌幅更大。",
+      "implication": "现货与合约市场分化加剧：AI服务器长约仍在涨，渠道库存和消费类需求已撑不住，周期顶部特征从NAND蔓延到DRAM现货。"
+    },
+    {
+      "published": "2026-12-08",
+      "title": "[News] Samsung Reportedly Raises 4Q DRAM Prices by Around 20% QoQ, With HBM and Server DRAM Leading Gains",
+      "source": "TrendForce (转引ETNews)",
+      "url": "https://www.trendforce.com/news/2026/12/08/news-samsung-reportedly-raises-4q-dram-prices-by-around-20-qoq-with-hbm-and-server-dram-leading-gains/",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "据ETNews，三星四季度DRAM合约价环比再涨约20%，为连续第四个季度上调，HBM与服务器DRAM领涨，长约客户已按新价执行供货。",
+      "implication": "合约价与暴跌的现货价背离，说明AI服务器内存需求仍扎实；但涨价也在向云厂商和OEM传导成本。"
+    },
+    {
+      "published": "2026-12-09",
+      "title": "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth",
+      "source": "Samsung Newsroom",
+      "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "neutral",
+      "summary": "三星宣布以约145亿美元全现金收购美国数据中心冷却厂商Modexus（每股267.35美元、溢价约87%），为三星史上最大收购，预计2027年中交割。",
+      "implication": "存储巨头把资本开支延伸到AI基础设施散热环节，押注数据中心建设延续；属产业链扩张信号，不直接改变存储供需。"
+    },
+    {
+      "published": "2026-12-09",
+      "title": "Hawley Introduces AI Data Center Moratorium Bill to Protect American Families",
+      "source": "U.S. Senate (Hawley)",
+      "url": "https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "参议员Hawley提出《AI数据中心暂停法案》：不满足电费全周期自担、征地按市价150%补偿等五项条件的新建或扩建AI数据中心将被联邦暂停一年，为首位提出此类法案的共和党参议员。",
+      "implication": "数据中心反对浪潮从地方听证和州立法升到联邦层面，若推进将直接威胁在建项目时间表；目前仅是提案，但政治方向明确。"
+    }
+  ]
+}
