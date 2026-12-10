@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T07:45:00+08:00",
+  "window": "2026-12-10 至 2026-12-11",
+  "assessment": {
+    "level": 4,
+    "reason": "维持4级：规则值+0.35；新增风险集中在融资链（Nscale因融资暂停450亿美元Anthropic园区）和英伟达中国退出、租赁模式，需求端有台积电11月营收+63.5%与科奇斯县放行SpaceX园区两件正面硬证据对冲，存储端本次未找到有分量的反面证据，故不上调。"
+  },
+  "items": [
+    {
+      "published": "2026-12-10",
+      "title": "TSMC November 2026 Revenue Report",
+      "source": "TSMC",
+      "url": "https://pr.tsmc.com/english/news/3361",
+      "topic": "demand",
+      "importance": 4,
+      "direction": "risk_down",
+      "summary": "台积电11月营收5,619.1亿新台币，环比-4.3%、同比+63.5%；1–11月累计5.05万亿、同比+45.3%。",
+      "implication": "代工龙头的硬数据说明AI芯片需求仍在高位，是本窗口需求层最强的正面证据，与OpenAI收入失速的报道相抗衡。"
+    },
+    {
+      "published": "2026-12-10",
+      "title": "Nscale puts Anthropic data centre project on hold amid financing set back",
+      "source": "ITV",
+      "url": "https://www.itv.com/news/2026-12-10/nscale-puts-anthropic-data-centre-project-on-hold-amid-financing-set-back",
+      "topic": "financing",
+      "importance": 4,
+      "direction": "risk_up",
+      "summary": "英国Nscale因融资问题暂停西弗吉尼亚Monarch Compute Campus建设，该园区是其与Anthropic约450亿美元合同的核心项目；彭博率先报道。",
+      "implication": "融资链裂缝第一次直接打断在建的超大AI园区，Anthropic产能交付蒙阴影，信用市场压力开始向实体建设传导。"
+    },
+    {
+      "published": "2026-12-10",
+      "title": "Jensen Huang says Nvidia will 'retain ownership' of AI cloud systems to combat chip smuggling",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "topic": "nvidia",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "黄仁勋在众议院情报委员会听证称，英伟达将对供应区域云厂商的AI系统保留所有权、改为租赁模式以防芯片走私，并限制Vera Rubin的获取渠道。",
+      "implication": "合规上回应了走私指控，但保留所有权意味着英伟达把系统留在自己账上、收入依赖客户租金，与区域云的循环敞口加深。"
+    },
+    {
+      "published": "2026-12-10",
+      "title": "[News] NVIDIA's Delayed 10-Q: H200 China Shipments Halted, Successor Licenses Not Being Pursued — Key Takeaways",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com/news/2026/12/10/news-nvidias-delayed-10-q-h200-china-shipments-halted-successor-licenses-not-being-pursued-key-takeaways/",
+      "topic": "nvidia",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "10-Q显示英伟达11月起停止向中国出货H200、且不寻求后继型号的出口许可；三季度中国（含香港）收入110.5亿美元、占比9.5%，同比近翻两番。",
+      "implication": "中国先进AI芯片市场正式退出，现有中国收入是管制前出货的存量；出口风险从调查层面落实到收入结构。"
+    },
+    {
+      "published": "2026-12-10",
+      "title": "Cochise County commission votes 7-2 to advance $50B SpaceX data center project",
+      "source": "AZ Family",
+      "url": "https://www.azfamily.com/2026/12/10/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "亚利桑那科奇斯县规划与分区委员会在近10小时会议后以7比2通过土地用途许可，推进SpaceX约500亿美元数据中心园区。",
+      "implication": "超大项目仍在地方审批层面放行，与Nscale停工形成对照：需求侧当前的约束是融资而不是建设意愿。"
+    },
+    {
+      "published": "2026-12-10",
+      "title": "DRAM Prices to Rise and NAND Flash to Fall in 2027: How Can Domestic Manufacturers Seize the \"Once-in-Thirty-Years Opportunity\" After the End of Broad-Based Price Increases?",
+      "source": "财联社（富途转载）",
+      "url": "https://news.futunn.com/en/post/1007052004/dram-prices-to-rise-and-nand-flash-to-fall-in",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "据财联社报道，机构预测DRAM合约价涨幅到2027年逐季收窄、NAND全年均价下跌15%–20%；中国厂商服务器DRAM份额2027年或升至40%–50%。",
+      "implication": "合约价动能衰减的预测与NAND现货崩落方向一致，存储周期见顶证据在累积；与美光CEO“短缺到2028”的判断相反。"
+    },
+    {
+      "published": "2026-12-09",
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c6jd7pvllve8o",
+      "topic": "nvidia",
+      "importance": 2,
+      "direction": "neutral",
+      "summary": "Megaspeed否认与被控向中国走私英伟达芯片的Sam Shao有关联，称从未授权对方代表公司行事。",
+      "implication": "治理事件中涉案方首次公开切割，方向取决于调查结论，暂不改判断。"
+    }
+  ]
+}
