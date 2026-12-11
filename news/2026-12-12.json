@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T08:55:00+08:00",
+  "window": "2026-12-11 至 2026-12-12",
+  "assessment": {
+    "level": 4,
+    "reason": "维持4级：规则值+0.344。新增风险条目多属同一事件聚集（ERCOT并网审计两条、英伟达治理两条），Nscale为停工后续；博通上调FY27 AI指引提供唯一方向对冲硬证据，UBS存储见顶属卖方预测而非硬数据，故不上调也不下调。"
+  },
+  "items": [
+    {
+      "published": "2026-12-11",
+      "title": "Texas Grid’s Delay of 18 Projects Risks Adding to AI Fears",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit",
+      "topic": "demand",
+      "importance": 4,
+      "direction": "risk_up",
+      "summary": "德州电网ERCOT在州长令审计后于周四晚推迟18个AI相关项目的并网进程，涉及约11吉瓦电力需求，相当于近12座核反应堆。",
+      "implication": "并网审批首次成批放慢AI园区，与Nscale因融资停工同向：本周期扩张正被融资与电网两道闸门同时减速。"
+    },
+    {
+      "published": "2026-12-12",
+      "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
+      "source": "Utility Dive",
+      "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "ERCOT周四发布两份报告：德州在规划数据中心多数没有签约的终端用电客户，电力将主要依赖电网；州监管机构12月17日开会讨论。",
+      "implication": "投机性管线首次有官方背书：无客户项目占多数，说明并网申请容量远超真实需求，是过度投资的直接量尺。"
+    },
+    {
+      "published": "2026-12-10",
+      "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "Nscale周三取消16.5亿美元收购Anscale的交易；称Monarch为临时停工、否认出售场地，预计融资关闭后2027年一季度复工。",
+      "implication": "现金紧缩从资本开支蔓延到并购承诺，Anthropic 450亿美元算力协议的交付不确定性继续累积。"
+    },
+    {
+      "published": "2026-12-11",
+      "title": "AI debt binge is starting to rattle credit markets",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/ai-debt-binge-is-starting-rattle-credit-markets-2026-12-11/",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "德银估算超大规模厂商今年发债约3200亿美元、2027年拟再募相近规模；美垃圾债利差三个月走阔117bp至377bp，为2025年4月来最高。",
+      "implication": "AI债务供给开始挤占整体信用市场，看板融资层警戒转为市场共识，低评级借款人融资成本率先上升。"
+    },
+    {
+      "published": "2026-12-10",
+      "title": "UBS flags 3 memory stocks to buy after massive pullback",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/ubs-flags-3-memory-stocks-to-buy-after-massive-pullback-5079325",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "据UBS：2027年NAND供给增速约24%将反超需求21%（原预期24%），NAND合约价三季度或转跌3%，DRAM见顶时点提前一个季度。",
+      "implication": "首个给出存储周期见顶时间表的卖方预测；其渠道调查显示中国云厂商因算力管制已缩减企业级SSD采购。"
+    },
+    {
+      "published": "2026-12-10",
+      "title": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
+      "topic": "nvidia",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "博通将FY2027 AI半导体收入预期由1150亿上调至1250亿美元，Q1指引260亿；称前沿客户定制芯片需求仍超供给，四大客户将量产。",
+      "implication": "定制芯片需求继续超供给，是对“需求将随股价回落”论的最硬反驳之一，同时继续分食英伟达份额。"
+    },
+    {
+      "published": "2026-12-12",
+      "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "topic": "nvidia",
+      "importance": 2,
+      "direction": "risk_up",
+      "summary": "众议院金融委首席民主党议员Waters周五致信SEC，追问是否已调查黄仁勋复职及披露是否充分；10-Q称董事会曾获外部律师确认政府无国安异议。",
+      "implication": "治理审视从走私案延伸到白宫与董事会层面，SEC调查存在扩大可能，但暂属间接基本面压力。"
+    },
+    {
+      "published": "2026-12-12",
+      "title": "Lutnick Slams Bessent to Senators Ahead of Hearing",
+      "source": "华尔街日报（Political Wire 转述）",
+      "url": "https://politicalwire.com/2026/12/11/lutnick-slams-bessent-to-senators-ahead-of-hearing/",
+      "topic": "nvidia",
+      "importance": 2,
+      "direction": "risk_up",
+      "summary": "据WSJ：商务部长Lutnick私下向参议员称英伟达芯片流入中国应归责财长Bessent所定政策、自己仅是执行；参院银行委听证下周举行。",
+      "implication": "内阁互相推责抬高对华管制加码概率、降低政策可预测性，下周听证会是出口政策的下一个节点。"
+    }
+  ]
+}
