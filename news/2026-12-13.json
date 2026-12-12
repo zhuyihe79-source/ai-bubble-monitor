@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T08:45:00+08:00",
+  "window": "2026-12-12 至 2026-12-13",
+  "items": [
+    {
+      "published": "2026-12-12",
+      "title": "Anthropic pauses some AI work and warns its technology has gotten riskier",
+      "source": "Washington Post",
+      "url": "https://www.washingtonpost.com/technology/2026/12/11/anthropic-pauses-training-next-ai-model-by-six-weeks-over-safety-fears/",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "neutral",
+      "summary": "Anthropic宣布因安全升级暂停下一代模型初始训练至少六周，并将未发布的Model 7灾难性风险评估由「极低」上调至「低」。",
+      "implication": "头部实验室首次主动暂停前沿训练：算力需求是顺延而非消失，但安全争议正成为新的政策变量。"
+    },
+    {
+      "published": "2026-12-11",
+      "title": "Rowan Pauses Texas Data Center, Adding to AI Build-Out Concerns",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/rowan-pauses-300-mw-texas-data-center-project-amid-grid-audit-mxhvww0a",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "Rowan Digital暂停德州Temple市Stampede数据中心（400兆瓦）施工：ERCOT审计后并网时间失去确定性，公司在投诉解决前不再推进。",
+      "implication": "州审计后果首次从「排队延迟」变成具名项目真停工，电网闸门开始实际卡住在建产能。"
+    },
+    {
+      "published": "2026-12-11",
+      "title": "Soluna and Applied Digital Close Dorothy 3 Joint Venture; ChronoScale Signs $1 Billion+ Lease for 52 MW+ AI Data Center",
+      "source": "PRNewswire（Soluna 公告）",
+      "url": "https://www.prnewswire.com/news-releases/soluna-and-applied-digital-close-dorothy-3-joint-venture-chronoscale-signs-1-billion-lease-for-52-mw-ai-data-center-302964303.html",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "APLD（合资51%）与Soluna的Dorothy 3园区关闭；APLD多数控股的ChronoScale签10年52.8兆瓦三净租约，租金约10.53亿美元。",
+      "implication": "房东与租客同受APLD控制：10.5亿美元「合同收入」来自关联方，循环结构在新云融资中再添实证。"
+    },
+    {
+      "published": "2026-12-09",
+      "title": "AWS' Dave Treadwell on the Memory and CPU Crunch",
+      "source": "The Information",
+      "url": "https://www.theinformation.com/newsletters/applied-ai/aws-dave-treadwell-memory-cpu-crunch",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "亚马逊AWS高管Treadwell称工程师用Rust重写Java服务，部分服务内存与CPU占用最多降90%；DRAM占美光FY26收入约75.6%。",
+      "implication": "存储涨价首次触发超大买家明确的需求弹性：省内存若扩散，DRAM超级周期的量价假设都需下修。"
+    },
+    {
+      "published": "2026-12-12",
+      "title": "Samsung, SK hynix, and Micron reportedly reconsider NAND expansion plans as prices tumble",
+      "source": "TweakTown",
+      "url": "https://www.tweaktown.com/news/115241/samsung-sk-hynix-and-micron-reportedly-reconsider-nand-expansion-plans-as-prices-tumble/index.html",
+      "topic": "memory",
+      "importance": 2,
+      "direction": "risk_up",
+      "summary": "据TweakTown：三星、海力士、美光因跌价与过剩风险重估NAND扩产；即便缩减投资，2027年NAND位元供给仍预计增25-30%。",
+      "implication": "存储商从竞逐涨价转向防守过剩：NAND价格战若兑现，将挤压本轮存储超级周期的盈利核心。"
+    },
+    {
+      "published": "2026-12-11",
+      "title": "SK's Chey Says AI Agents and Humanoids Will Spur Memory Demand",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/sk-s-chey-says-ai-agents-and-humanoids-will-spur-memory-demand",
+      "topic": "memory",
+      "importance": 2,
+      "direction": "risk_down",
+      "summary": "SK集团会长崔泰源为AI存储景气辩护：AI代理与人形机器人将带来海量新需求，淡化市场对可持续性的疑虑。",
+      "implication": "海力士母公司掌门人公开背书更长需求曲线，是存储主题最直接的当事方反面证据。"
+    },
+    {
+      "published": "2026-12-11",
+      "title": "Here's One Place Where Data Centers Are Lowering Residents' Electric Bills",
+      "source": "华尔街日报（Yahoo 转载）",
+      "url": "https://finance.yahoo.com/energy/articles/one-place-where-data-centers-130000292.html",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "据WSJ：谷歌、微软、亚马逊为印第安纳电网扩容买单，AEP旗下电力公司拟未来三年下调居民与商业电价，白宫欲推为范本。",
+      "implication": "「数据中心抬高电费」的政治阻力首现解决模板：大客户直付若推广，并网排队与社区反对同时减压。"
+    },
+    {
+      "published": "2026-12-12",
+      "title": "Sierra Club wants regulatory redo for Entergy's Meta data center power plans",
+      "source": "Louisiana Illuminator",
+      "url": "https://lailluminator.com/2026/12/11/meta-entergy-challenged-by-sierra-club-baaja/",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "塞拉俱乐部依新联邦法BAAJA向路易斯安那监管机构申请重审Entergy为Meta园区新建七座燃气电厂的方案，主张Meta承担全部增量成本。",
+      "implication": "电力成本分摊被联邦法拉上台面：AI园区的隐性电价补贴正被逐一关掉，Meta该项目供电方案或被迫重来。"
+    },
+    {
+      "published": "2026-12-13",
+      "title": "New Data Center Demos an Energy-Saving Mode",
+      "source": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+      "topic": "demand",
+      "importance": 2,
+      "direction": "risk_down",
+      "summary": "英伟达与Emerald AI在弗吉尼亚Manassas的Aurora园区示范柔性负荷：2027年满负荷后可在电网紧张时削减约20%用电。",
+      "implication": "并网瓶颈出现工程化解法：可中断算力负荷若可复制，电网为数据中心预留的容量要求将下降。"
+    }
+  ],
+  "assessment": {
+    "level": 4,
+    "reason": "维持4级：规则值+0.371。风险条目仍有聚集（Rowan属ERCOT审计后续、Nscale两报道同源），Dorothy 3关联租赁与亚马逊省内存是独立新增裂缝，但TSMC营收、博通上调指引及印第安纳电价模板提供硬对冲。"
+  }
+}
