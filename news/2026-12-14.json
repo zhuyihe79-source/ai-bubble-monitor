@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T08:20:00+08:00",
+  "window": "2026-12-13 至 2026-12-14",
+  "items": [
+    {
+      "published": "2026-12-13",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "source": "TechCrunch（转华尔街日报）",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "topic": "demand",
+      "importance": 4,
+      "direction": "risk_up",
+      "summary": "据华尔街日报：OpenAI 11月多数收入目标未达成，企业版销售低于目标42%，企业客户支出环比仅增1%，GitHub等大客户支出明显下滑。",
+      "implication": "需求裂缝有了颗粒度：企业采用与API消耗双双走弱，是财报之外最直接的负向硬证据。"
+    },
+    {
+      "published": "2026-12-13",
+      "title": "Samsung narrows gap with SK hynix in HBM market in Q3: data",
+      "source": "Yonhap（引 Counterpoint）",
+      "url": "https://en.yna.co.kr/view/AEN20261213001500320",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "Counterpoint：三季度三星HBM市占升至35%（同比+12个百分点），SK海力士由56%降至44%，差距缩至9个百分点，三家均已产生HBM4收入。",
+      "implication": "HBM从一家独大走向三足并进，供给瓶颈与单一供应商议价力被稀释，是存储主题实质降温证据。"
+    },
+    {
+      "published": "2026-12-13",
+      "title": "MATCH Act's inclusion in defense bill disquiets foreign governments worried about US oversteps",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/match-acts-inclusion-in-defense-bill-disquiets-foreign-governments-worried-about-us-oversteps-200543729.html",
+      "topic": "nvidia",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "MATCH法案进入两院版2027国防授权法案，要求ASML、东京电子等限制对华设备销售，否则面临美国出口管制；文本发布后ASML、TEL股价跌约2%和8%。",
+      "implication": "对华芯片管制从行政规则升格为立法捆绑，若随国防法案通过，设备与算力出口将进一步收紧并外溢到盟友体系。"
+    },
+    {
+      "published": "2026-12-12",
+      "title": "Huawei projects tenfold surge in Ascend AI chip shipments despite US export controls",
+      "source": "南华早报",
+      "url": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls",
+      "topic": "nvidia",
+      "importance": 3,
+      "direction": "neutral",
+      "summary": "华为轮值董事长徐直军：2026年昇腾AI芯片出货已超100万片、远超内部预期，未来五年预计再增十倍；今年营收有望超1万亿元人民币，瓶颈在供给不足。",
+      "implication": "中国在被管制下继续以自研芯片扩充AI算力，长期侵蚀英伟达可及市场；短期受制程、工具与供给约束。"
+    },
+    {
+      "published": "2026-12-12",
+      "title": "OpenAI eyes early 2027 IPO after Anthropic's successful debut",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "据BI：OpenAI向IPO行业表示力争2027年上半年上市、年初即就绪，估值须超过最近一轮的1.25万亿美元；Anthropic现较83美元发行价高近50%。",
+      "implication": "收入失速的最大AI公司把融资重心转向公开市场，万亿级发行若落地将是周期后段的标志性股权供给事件。"
+    },
+    {
+      "published": "2026-12-11",
+      "title": "Accelerated U.S. Transition to Post-Quantum Cryptography to Drive Global Networking and Memory Upgrades, Says TrendForce",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261211-13353.html",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "TrendForce：NSA后量子密码标准CNSA 2.0自2027年起强制国安系统新采购达标；PQC密钥与签名比现行大十余倍，将拉动DRAM、NOR Flash与SoC升级。",
+      "implication": "存储需求首次出现AI之外的政策性新增引擎，为超级周期的下行情形提供缓冲。"
+    },
+    {
+      "published": "2026-12-10",
+      "title": "Global Top Ten Foundry Revenue Rises 13.9% QoQ in 3Q26 as Advanced-Node Shipments Ramp Up and Mature-Node Price Hikes Take Effect, Says TrendForce",
+      "source": "TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261210-13349.html",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "三季度全球前十大代工营收创纪录609.4亿美元、环比+13.9%；台积电份额升至74%、Q4先进制程预计满载；三星代工受HBM4基板拉动环比+5.2%。",
+      "implication": "供应链仍在创纪录满产、价格上行扩散到成熟制程，需求层的强劲有供给侧官方数据印证。"
+    }
+  ],
+  "assessment": {
+    "level": 4,
+    "reason": "维持4级：规则值+0.358。OpenAI收入失速与IPO筹划属同一财务主线、重复计权，MATCH立法化是独立增量；HBM三足化、代工满产与后量子密码新需求构成硬对冲。"
+  }
+}
