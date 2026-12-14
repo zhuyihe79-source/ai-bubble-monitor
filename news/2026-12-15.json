@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T08:50:00+08:00",
+  "window": "2026-12-14 至 2026-12-15",
+  "items": [
+    {
+      "published": "2026-12-15",
+      "title": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion",
+      "source": "Oracle IR / CNBC",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+      "topic": "financing",
+      "importance": 4,
+      "direction": "risk_down",
+      "summary": "Q2营收221亿美元+38%，云+80%、IaaS+146%，新签420亿合同；RPO 6380亿同比+1150亿但环比-4%低于共识；FCF -244亿。",
+      "implication": "收入加速兑现叠加200亿融资到位，融资链断裂风险下降；但RPO环比首次下滑是新签放缓的领先预警。"
+    },
+    {
+      "published": "2026-12-15",
+      "title": "Senators demand Lutnick revoke Nvidia licenses and investigate smuggling",
+      "source": "The Washington Post / 参议院银行委员会信函原文",
+      "url": "https://www.banking.senate.gov/wp-content/uploads/2026/12/2026.12.14-Letter-to-Commerce-re-Export-Control-Actions.pdf",
+      "topic": "nvidia",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "参院银行委两党四议员致函商务部：立即撤销英伟达对华及东南亚中介出口许可、把Novagate等Megaspeed关联列入实体清单，并查英伟达是否作不实陈述。",
+      "implication": "管制压力从调查升级为正式的撤销许可要求，若商务部执行将直接砍掉东南亚转口渠道出货。"
+    },
+    {
+      "published": "2026-12-15",
+      "title": "US Backs $3.5 Billion AI Push in Argentina's Vast Shale Region",
+      "source": "Bloomberg",
+      "url": "https://bloomberg.com/news/articles/2026-12-14/us-backs-3-5-billion-ai-push-in-argentina-s-vast-shale-region",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "美国进出口银行与Pampa、Firebird联合声明：愿为瓦卡穆尔塔AI园区提供至多35亿美元，项目总投资或达100亿美元，以当地天然气服务拉美与美国AI客户。",
+      "implication": "美国出口信贷亲自下场为海外AI园区背书，融资链从公司债、私募信贷进一步延伸到国家信用。"
+    },
+    {
+      "published": "2026-12-15",
+      "title": "Anthropic rises as bullish Wall St calls help offset lockup expiry concerns",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/wall-street-bullish-anthropic-analysts-initiate-coverage-after-ipo-2026-12-14/",
+      "topic": "financing",
+      "importance": 2,
+      "direction": "neutral",
+      "summary": "3.03亿股（占总股本2.2%、约350亿美元）12月15日起解禁；静默期结束，摩根士丹利列其为首选、多家承销商齐发买入评级，周一股价逆势上涨。",
+      "implication": "巨额解禁首日由买入评级对冲、供给冲击暂被吸收，但到2027年11月还有多批解禁。"
+    },
+    {
+      "published": "2026-12-11",
+      "title": "Micron Sees Supply Growth \"in the Low 20s\" for 2027 and 2028, Yet Tighter Than 2026. Bernstein Has a Problem",
+      "source": "TIKR/雅虎财经（转述美光CEO在UBS大会发言）",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-sees-supply-growth-low-180624037.html",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "据转述，美光CEO在UBS大会称：2027-28年DRAM供给增速仅低20%上下、两年都比2026更紧；伯恩斯坦则预期DRAM价格约12个月内见顶。",
+      "implication": "大厂给出多年供给纪律口径，存储超级周期的过剩风险被推后；与见顶派的分歧将在12-17美光财报见分晓。"
+    },
+    {
+      "published": "2026-12-15",
+      "title": "South Korea's SK Hynix to build first-ever Japan chip fab",
+      "source": "Nikkei Asia",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-first-ever-japan-chip-fab",
+      "topic": "memory",
+      "importance": 2,
+      "direction": "risk_down",
+      "summary": "据日经：SK海力士拟在宫城县建在日首厂（后道封装），投资数百亿日元、贴近日本设备材料集群，另在东京圈设研发中心；公司未回应。",
+      "implication": "先进封装瓶颈环节继续扩产并分散布局，2027年后供给约束小幅缓解。"
+    }
+  ],
+  "assessment": {
+    "level": 4,
+    "reason": "维持4级（规则值+0.28）：甲骨文财报为最强反向硬证据，但一条难抵窗口内治理与融资压力累积；英伟达主题本次未找到有分量的新反面证据。"
+  }
+}
