@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T08:20:00+08:00",
+  "window": "2026-12-15 至 2026-12-16",
+  "assessment": {"level": 4, "reason": "维持4级（规则值+0.33）：英伟达对华停供与卖方融资（甲骨文贷款、亚马逊账期）是两条独立的新风险，Copilot周活翻倍和Anthropic悉尼租约只能部分对冲；存储与英伟达主题本次未找到有分量的反面证据。"},
+  "items": [
+    {
+      "published": "2026-12-15",
+      "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+      "topic": "nvidia",
+      "importance": 4,
+      "direction": "risk_up",
+      "summary": "据路透两名知情人：英伟达通知中国客户暂停L20、RTX Pro 5000/6000D等四款合规芯片出货，并取消12月RTX Pro 5500小批量交付；字节、阿里、腾讯曾订300多万张、超350亿美元。",
+      "implication": "中国收入（上季110.5亿、占9.5%）从监管风险变成实际停供，2027年指引需扣掉这块；也说明管制压力已逼英伟达主动收缩。"
+    },
+    {
+      "published": "2026-12-16",
+      "title": "Nvidia sweetens terms for US buyers to cushion export control blow",
+      "source": "Semafor（路透、FT 印证；甲骨文 10-Q 确认 157 亿额度）",
+      "url": "https://www.semafor.com/article/12/15/2026/nvidia-sweetens-terms-for-us-buyers-to-cushion-export-control-blow",
+      "topic": "financing",
+      "importance": 4,
+      "direction": "risk_up",
+      "summary": "据Semafor：甲骨文10-Q中157亿美元供应商担保贷款（5.5%固定、五年）的出借方是英伟达；英伟达还给亚马逊近一年账期（FT称364天、Meta 90天），以稳住订单。",
+      "implication": "卖方融资从入股客户扩展到直接放贷和延长账期，收入质量下降、循环交易坐实；也说明美国本土需求需要优惠条件才能补上海外缺口。"
+    },
+    {
+      "published": "2026-12-15",
+      "title": "Oracle Corporation Form 10-Q for the quarter ended November 30, 2026",
+      "source": "SEC EDGAR（甲骨文 10-Q）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "甲骨文10-Q：尚未起租、未入表的租约承诺2630亿美元（几乎全为数据中心，期限15-19年，FY27Q3至FY29起租），8月底为2880亿；经营租赁负债升至425亿。",
+      "implication": "表外承诺正逐季转入负债表，未来十余年刚性租金远超当前现金流，收入一旦不及预期就是硬性财务压力；承诺额回落是起租转表所致，不是新签放缓的直接证据。"
+    },
+    {
+      "published": "2026-12-14",
+      "title": "Anthropic Offers Rare Interest-Cost Subsidy for Data Center Debt",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "据彭博：TeraWulf为Anthropic租用的肯塔基园区发52.5亿美元垃圾债，向投资者承诺收益率不超过约8.6%，超出部分由Anthropic承担，是已知首例租户替房东补贴利息。",
+      "implication": "垃圾债市场已需要租户兜底才能定价，融资成本正从开发商回流到AI公司自己的损益表。"
+    },
+    {
+      "published": "2026-12-15",
+      "title": "Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/",
+      "topic": "financing",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "据路透：英伟达参股的Nscale近日探讨与Ionic Digital（现金约5.61亿美元、无负债）反向合并以借壳上市补充现金，谈判已告吹；公司称只是投行提议、未直接接触。",
+      "implication": "新云在暂停450亿园区、放弃收购之后又试图借壳找钱，现金压力在加深，英伟达对新云的投资敞口风险上升。"
+    },
+    {
+      "published": "2026-12-15",
+      "title": "Memory chip prices set to slide from 2028 as supply outpaces demand",
+      "source": "Reuters（Omdia 首尔论坛）",
+      "url": "https://www.reuters.com/technology/memory-chip-prices-set-slide-2028-supply-outpaces-demand-2026-12-15/",
+      "topic": "memory",
+      "importance": 3,
+      "direction": "risk_up",
+      "summary": "Omdia预测通用DRAM价格2026年涨322%、2027年涨30%后，2028年跌12%、2029年再跌30%；DRAM产出增速由2027年22%升至2028年23%、2029年27%。",
+      "implication": "第三方机构首次给出带数字的DRAM下行时间表，理由包括新云和云厂商因融资收缩放慢capex，与三星、海力士“紧到2028-2030”的口径相反。"
+    },
+    {
+      "published": "2026-12-15",
+      "title": "Anthropic signs 15-year lease for another Australian data centre",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/australias-macquarie-technology-signs-anthropic-lease-7095-million-data-centre-2026-12-15/",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "Anthropic签15年租约，独家租用Macquarie Technology悉尼55MW的IC3 SuperWest（估值11亿澳元），预计满载后年EBITDA约2.3亿澳元；房东股价盘中涨26%。",
+      "implication": "头部模型公司仍在签长期、具名的算力租约，终端需求在已上市的AI公司层面没有退潮。"
+    },
+    {
+      "published": "2026-12-16",
+      "title": "Microsoft's AI Copilot Passes 80 Million Active Weekly Users",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users",
+      "topic": "demand",
+      "importance": 3,
+      "direction": "risk_down",
+      "summary": "据彭博援引内部会议：微软Copilot商业周活跃用户超8000万，较一年前翻倍以上，留存和回答质量提升；6月付费用户超3000万（周活含免费）。",
+      "implication": "企业端AI使用量仍在翻倍，支撑云厂商capex的需求端没有出现裂缝；但周活含免费用户，变现程度仍待财报确认。"
+    },
+    {
+      "published": "2026-12-15",
+      "title": "BofA fund manager survey: Hedge funds have capitulated, but everyone else is all-in",
+      "source": "investingLive（美银12月基金经理调查）",
+      "url": "https://investinglive.com/stocks/bofa-fund-manager-survey-hedge-funds-have-capitulated-but-everyone-else-is-all-in/",
+      "topic": "demand",
+      "importance": 2,
+      "direction": "risk_up",
+      "summary": "美银12月调查（161位经理、4640亿美元AUM）：56%预计半年内有云厂商宣布削减capex（10月为30%）；对冲基金多空净敞口为2009年2月以来最低。",
+      "implication": "买方已在为capex下调定价，若真有云厂商下修，冲击可能小于预期；但预期本身会抬高新项目的融资门槛。"
+    }
+  ]
+}
